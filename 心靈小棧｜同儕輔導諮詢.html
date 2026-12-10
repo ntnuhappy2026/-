@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>心靈小棧｜同儕輔導諮詢</title>
+<meta name="claude:search" content="學輔中心旗下同儕輔導服務「心靈小棧」的一頁式介紹網站。同學可以了解能聊哪些主題、怎麼預約，並點選按鈕填寫預約表單。柔和的蜜桃粉與藕紫配色，圓潤字體，溫暖接納的氛圍。類似校園心理輔導入口頁。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdeee9; --paper:#fffaf7; --ink:#4b3b52; --ink-soft:#7a6a80;
+  --peach:#f6c4a8; --butter:#f7e2a3; --sage:#b5d6bc; --lilac:#c9c4ee; --deep:#5b4668;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#2e2433; --paper:#3b2f42; --ink:#fbeee8; --ink-soft:#d8c8d4; --deep:#241b29;
+  }
+}
+:root[data-theme="dark"]{--bg:#2e2433;--paper:#3b2f42;--ink:#fbeee8;--ink-soft:#d8c8d4;--deep:#241b29}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Huninn","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.9;font-size:17px}
+main{max-width:720px;margin:0 auto;padding:28px 22px 0}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.brand{display:inline-flex;align-items:center;gap:10px;background:var(--paper);padding:7px 18px 7px 9px;
+  border-radius:999px;font-size:15px}
+.dot{width:30px;height:30px;border-radius:50%;background:var(--sage);display:grid;place-items:center}
+
+.hero{margin-top:34px;background:var(--paper);border-radius:44px 44px 44px 14px;padding:38px 28px 32px;
+  box-shadow:0 10px 0 var(--peach)}
+h1{margin:0 0 14px;font-size:clamp(30px,7.4vw,44px);line-height:1.4;font-weight:400}
+.lead{margin:0;color:var(--ink-soft)}
+.cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;background:var(--deep);color:#fffaf7;text-decoration:none;padding:15px 30px;
+  border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.note{margin:0;font-size:14px;color:var(--ink-soft)}
+.moon{width:96px;height:auto;margin-left:auto}
+
+section{margin-top:58px}
+h2{font-size:26px;line-height:1.5;margin:0 0 6px;font-weight:400}
+.sub{margin:0 0 20px;color:var(--ink-soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{padding:9px 18px;border-radius:999px;background:var(--peach);color:#4b3b52}
+.chips li:nth-child(4n+2){background:var(--butter)}
+.chips li:nth-child(4n+3){background:var(--sage)}
+.chips li:nth-child(4n+4){background:var(--lilac)}
+
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--paper);border-radius:26px;padding:18px 22px 18px 70px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:20px;top:17px;width:38px;height:38px;border-radius:50%;
+  background:var(--butter);color:#4b3b52;display:grid;place-items:center}
+ol.steps b{display:block;font-size:18px;font-weight:400}
+ol.steps span{color:var(--ink-soft)}
+
+.two{display:grid;gap:14px}
+@media(min-width:640px){.two{grid-template-columns:1fr 1fr}}
+.card{background:var(--paper);border-radius:28px 28px 28px 10px;padding:22px 24px}
+.card:nth-child(2){border-radius:28px 28px 10px 28px}
+.card h3{margin:0 0 4px;font-size:18px;font-weight:400}
+.card p{margin:0;color:var(--ink-soft)}
+
+.wrap{margin:60px -22px 0}
+.book{background:var(--deep);color:#fffaf7;border-radius:44px 44px 0 0;text-align:center;
+  padding:48px 26px calc(40px + env(safe-area-inset-bottom,0px))}
+.book h2{font-size:27px}
+.book p{margin:0 auto 24px;max-width:28em;opacity:.92}
+.book .btn{background:var(--butter);color:#4b3b52}
+.flowers{font-size:22px;margin-bottom:12px;letter-spacing:6px}
+footer{font-size:13px;opacity:.8;margin-top:28px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(max-width:520px){.moon{display:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="dot" aria-hidden="true">☺</span>NTNUSCC｜心靈小棧</div>
+
+  <div class="hero">
+    <h1>累了的時候，<br>可以來這裡坐坐</h1>
+    <p class="lead">心靈小棧是學輔中心的同儕輔導服務。不評價、不催促，也不用急著找到答案，我們先陪你把想說的慢慢說出來。</p>
+    <div class="cta-row">
+      <a class="btn book-link" href="#book">預約 15 分鐘輕鬆聊</a>
+      <p class="note">不用準備，也不必是大煩惱。</p>
+      <svg class="moon" viewBox="0 0 100 100" role="img" aria-label="月亮與星星插圖">
+        <circle cx="46" cy="52" r="34" fill="#f7e2a3"/><circle cx="62" cy="44" r="30" fill="#fffaf7"/>
+        <path d="M80 16l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f6c4a8"/><circle cx="20" cy="22" r="3" fill="#b5d6bc"/>
+      </svg>
+    </div>
+  </div>
+
+  <section aria-labelledby="topics">
+    <h2 id="topics">想聊什麼都可以</h2>
+    <p class="sub">下面只是舉例，其他想說的也都歡迎。</p>
+    <ul class="chips">
+      <li>報告與課業卡關</li>
+      <li>同儕、室友相處</li>
+      <li>感情與人際焦慮</li>
+      <li>要不要轉系、換方向</li>
+      <li>生涯與夢想</li>
+      <li>最近心情有點悶</li>
+      <li>只是想找人說說話</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="how">
+    <h2 id="how">怎麼開始</h2>
+    <p class="sub">三個小步驟，照你的步調來。</p>
+    <ol class="steps">
+      <li><b>填寫預約表單</b><span>選你方便的時段，也可以先留下想聊的大概方向。</span></li>
+      <li><b>收到確認訊息</b><span>我們會與你確認時間與地點。</span></li>
+      <li><b>來聊聊</b><span>由受過訓練的同儕輔導員陪你，聊多少、聊什麼，都由你決定。</span></li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="about">
+    <h2 id="about">你可能想先知道</h2>
+    <div class="two" style="margin-top:16px">
+      <div class="card"><h3>同儕輔導是什麼？</h3><p>由同為學生的輔導員傾聽與陪伴。我們不下診斷，需要專業協助時，會協助你連結學輔中心。</p></div>
+      <div class="card"><h3>我說的內容會怎麼被對待？</h3><p>你的分享會被好好尊重。保密的詳細原則，歡迎在預約時或見面時直接問我們。</p></div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="book" id="book">
+      <div class="flowers" aria-hidden="true">🌼🌱🌸🌱🌼</div>
+      <h2>準備好了，或還沒準備好，都歡迎</h2>
+      <p>想聊的時候，心靈小棧都在這裡。</p>
+      <a class="btn book-link" href="#book">前往預約</a>
+      <footer>國立臺灣師範大學 學務處學生輔導中心｜學輔護心團 心靈小棧</footer>
+    </div>
+  </div>
+</main>
+<script>
+const BOOKING_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfodUCf4GxAumok7DaS1Ihu3mTfr1MduAVLewmocfBHADflWQ/viewform";
+document.querySelectorAll(".book-link").forEach(function(a){
+  if(BOOKING_URL){a.href=BOOKING_URL;a.target="_blank";a.rel="noopener";}
+});
+</script>
+</body>
+</html>
